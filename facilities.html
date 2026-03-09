@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facilities - Loving Homes</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            background-color: #ff9800;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .facility-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .facility-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .facility-card h3 {
+            margin-bottom: 10px;
+            color: #ff9800;
+        }
+        
+        .facility-card p {
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Loving Homes</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">&#9776;</div>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Our Facilities</h2>
+        <div class="facilities-grid">
+            <div class="facility-card">
+                <img src="images/dog-grooming.jpg" alt="Grooming Spa">
+                <h3>Grooming Spa</h3>
+                <p>Professional grooming for your dog, including bathing, trimming, and nail care, ensuring they feel clean and comfortable.</p>
+            </div>
+
+            <div class="facility-card">
+                <img src="images/dog-hero.jpg" alt="Heated Rooms">
+                <h3>Heated Rooms</h3>
+                <p>Cozy heated rooms for your pet to rest in comfort, providing a warm and relaxing environment year-round.</p>
+            </div>
+
+            <div class="facility-card">
+                <img src="images/dog-daycare.jpg" alt="Outdoor Grass Area">
+                <h3>Outdoor Grass Area</h3>
+                <p>Safe and spacious outdoor grassy areas for dogs to play, run, and socialize in a secure environment.</p>
+            </div>
+
+            <div class="facility-card">
+                <img src="images/dog-hero.jpg" alt="24/7 Vet Service">
+                <h3>24/7 Vet Service</h3>
+                <p>Round-the-clock veterinary services to ensure your pet's health and safety at all times.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Loving Homes</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* About Page Specific */
+        
+        .about-section {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            padding: 50px 20px;
+        }
+        
+        .about-image {
+            flex: 1 1 300px;
+            max-width: 400px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .about-text {
+            flex: 2 1 400px;
+            font-size: 18px;
+            line-height: 1.8;
+            color: #333;
+        }
+        
+        .about-text h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #ff7f50;
+        }
+        
+        @media (max-width: 768px) {
+            .about-section {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Loving Homes</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">&#9776;</div>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-image">
+            <img src="images/dog-relax.jpg" alt="Relaxing Dog">
+        </div>
+        <div class="about-text">
+            <h2>About Loving Homes</h2>
+            <p>
+                Welcome to Loving Homes, the premier dog hotel located in the heart of Hong Kong. We are dedicated to providing a safe, comfortable, and luxurious environment for your beloved pets. Our hotel features heated and cooled rooms, plush bedding, and a serene
+                atmosphere to ensure your dog feels at home while you are away.
+            </p>
+            <p>
+                Our services include professional grooming, daily forest walks, indoor and outdoor play areas, and a full range of veterinary services available 24/7. Each dog is given personalized attention with tailored activity plans that fit their energy levels and
+                preferences. Our trained staff monitor every guest closely to ensure their health, safety, and happiness.
+            </p>
+            <p>
+                At Loving Homes, we also provide enrichment activities such as agility training, interactive toys, and socialization with other friendly dogs. Daily updates, photos, and progress reports are available for owners to stay connected with their pets. Whether
+                you need short-term care or long-term boarding, we offer flexible packages that cater to every need.
+            </p>
+            <p>
+                Our mission is to combine comfort, care, and fun in one place. Every dog leaves our hotel happy, healthy, and pampered, ensuring that their stay is an unforgettable experience. We strive to create a loving and secure environment where pets are treated
+                as part of our family.
+            </p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
